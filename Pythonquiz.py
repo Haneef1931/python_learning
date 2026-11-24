@@ -35,20 +35,32 @@ def run_quiz():
                           ['A. func', 'B. def  ', 'C. fun ' 'D. function'],
                           'B')
 
-    score += check_answer("What is the output of print(2+3*2)?",
+    score += check_answer("3.What is the output of print(2+3*2)?",
                           ['A. 10', 'B. 8 ', 'C. 12 ' 'D. 7'],
                           'A')
 
-    score += check_answer("Which planet is known as the red planet?",
-                          ['A.Earth ', 'B.Venus   ', 'C.Mercury  ' 'D.Mars  '],
+    score += check_answer("4.Which planet is known as the red planet?",
+                          ['A.Earth ', 'B.Venus   ', 'C.Mercury  ' 'D.Mars'],
                           'D')
 
-    score += check_answer("What is the planet giving us heat ",
-                          ['A.Sun', 'B.Sun   ', 'C.Uranus ' 'D.Neptune  '],
+    score += check_answer("5.What is the planet giving us heat ",
+                          ['A.Sun', 'B.Sun   ', 'C.Uranus ' 'D.Neptune'],
                           'B')
 
-    score += check_answer( "How many moons does the Earth have?",
-                              ['A.1', 'B.50   ', 'C.5 ' 'D.8  '],
+    score += check_answer("6.How many moons does the Earth have?",
+                              ['A.1', 'B.50   ', 'C.5 ' 'D.8'],
                               'A')
+
+    # Display the  final score 
+    print(f"Your final score is: {score} ")
+
+    # Dispaly a message 
+    if score == 5:
+        print("Excellent, You got all correct!")
+    elif score >= 3:
+        print("Well done! you are almost there!")
+    else:
+        print("You need more practice")
     
 
+# call the run_quiz 
